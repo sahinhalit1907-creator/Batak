@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Batak Ustası</title>
 <style>
-:root{--base:clamp(40px,min(8.5vw,9.5vh),92px);--tcw:clamp(50px,min(11.5vw,12.5vh),108px);--hcw:clamp(64px,min(19vw,19vh),170px);--rcw:clamp(32px,min(7vw,7.5vh),54px);--cw:var(--base);--ch:calc(var(--cw)*1.42);--gold:#d8b86a}
+:root{--base:clamp(40px,min(8.5vw,9.5vh),92px);--tcw:clamp(36px,min(10.5vw,8.5vh),100px);--hcw:clamp(64px,min(19vw,19vh),170px);--rcw:clamp(32px,min(7vw,7.5vh),54px);--cw:var(--base);--ch:calc(var(--cw)*1.42);--gold:#d8b86a}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:#0b1d17;color:#e4e0d0;font-family:'Segoe UI',system-ui,Roboto,sans-serif;overflow:hidden}
 #app{display:flex;flex-direction:column;height:100dvh}
-header{display:flex;gap:8px;align-items:center;padding:3px 8px;position:relative;z-index:40;background:linear-gradient(#0f221b,#0b1914);border-bottom:1px solid #29503f;flex-wrap:wrap}
+header{display:flex;gap:6px;align-items:center;padding:2px 6px;position:relative;z-index:40;background:linear-gradient(#0f221b,#0b1914);border-bottom:1px solid #29503f;flex-wrap:wrap}
 header h1{font-size:14px;margin:0;color:var(--gold);letter-spacing:.5px;white-space:nowrap}
-#scorebar{display:flex;gap:6px;flex:1;overflow:auto;font-size:12px;min-width:0;scrollbar-width:none}
-#live{display:none;justify-content:center;gap:6px;flex-wrap:wrap;padding:3px 8px;background:#071a12;border-bottom:1px solid #1d4633;font-size:12.5px}
-#live .chip{padding:2px 10px}
+#scorebar{display:flex;gap:5px;flex:1;overflow:auto;font-size:11px;min-width:0;scrollbar-width:none}
+#live{display:none;justify-content:center;gap:4px;flex-wrap:wrap;padding:1px 6px;background:#071a12;border-bottom:1px solid #1d4633;font-size:11px}
+#live .chip{padding:1px 8px}
 #live .chip.tgt{border-color:var(--gold)}
 #live .chip.done{background:#1f6a3f;border-color:#5ee08a}
 #live .chip small{opacity:.8;font-weight:400}
 #moreWrap{position:relative}
-#bMore{font-size:18px;line-height:1;padding:3px 11px}
+#bMore{font-size:15px;line-height:1;padding:2px 9px}
 #drop{display:none;position:absolute;right:0;top:100%;margin-top:6px;flex-direction:column;gap:6px;background:rgba(5,25,17,.97);border:1px solid var(--gold);border-radius:12px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.6);min-width:150px}
 #drop.open{display:flex}
 #drop .btn{text-align:left;white-space:nowrap}
-.chip{padding:3px 9px;border-radius:12px;background:#16352a;border:1px solid #29503f;white-space:nowrap}
+.chip{padding:2px 8px;border-radius:12px;background:#16352a;border:1px solid #29503f;white-space:nowrap}
 .chip b{color:var(--gold)}
 .chip.me{border-color:var(--gold)}
 button{font:inherit;cursor:pointer}
@@ -69,7 +69,7 @@ button{font:inherit;cursor:pointer}
 .card .cm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:calc(var(--cw)*.55);opacity:.92}
 .card.back{background:repeating-linear-gradient(45deg,#7a1f2b 0 6px,#5e1621 6px 12px);border:2px solid #f3efe0;box-shadow:0 2px 5px rgba(0,0,0,.45),inset 0 0 0 2px #c9922e}
 .card.back *{display:none}
-#hand{--cw:var(--hcw);display:flex;justify-content:center;padding:22px 8px 2px;min-height:calc(var(--cw)*1.42 + 20px)}
+#hand{--cw:var(--hcw);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:20px 8px 2px}#hand .hr{display:flex;justify-content:center;flex:none}
 #hand .card.ok{cursor:pointer;transform:translateY(-8px);box-shadow:0 0 0 2px var(--gold),0 6px 12px rgba(0,0,0,.5)}
 #hand .card.ok:hover{transform:translateY(-16px)}
 #hand .card.dim{filter:brightness(.68) saturate(.85)}
@@ -78,9 +78,9 @@ button{font:inherit;cursor:pointer}
 #hand .card.hint,.rev .card.hint{box-shadow:0 0 0 4px #6ab7ff,0 0 16px #6ab7ff;transform:translateY(-14px)}
 .rev .card.ok{cursor:pointer;box-shadow:0 0 0 2px var(--gold)}
 .rev .card.dim{filter:brightness(.68) saturate(.85)}
-#status{text-align:center;font-size:13px;min-height:20px;padding:2px 8px;color:#d9ceab}
-#info{font-size:12px;background:rgba(0,0,0,.35);border-radius:10px;padding:3px 10px;margin-bottom:4px;text-align:center}
-#info .big{font-size:18px;vertical-align:middle}
+#status{text-align:center;font-size:12px;min-height:16px;padding:1px 8px;color:#d9ceab}
+#info{font-size:11px;background:rgba(0,0,0,.35);border-radius:10px;padding:1px 8px;margin-bottom:2px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#info .big{font-size:14px;vertical-align:middle}
 .red{color:#ff5a5a}
 #trick{--cw:var(--tcw);position:relative;width:min(100%,calc(var(--cw)*3.6));height:calc(var(--cw)*1.42*2.1)}
 .slot{position:absolute}
@@ -125,7 +125,7 @@ th{color:var(--gold)}
 td.pos{color:#7ee2a0}td.neg{color:#ff8a8a}
 .row{display:flex;gap:8px;justify-content:flex-end;margin-top:12px;flex-wrap:wrap}
 @media(max-height:520px){:root{--base:clamp(30px,6.5vh,46px);--tcw:clamp(38px,10vh,56px);--hcw:clamp(48px,15vh,78px);--rcw:clamp(26px,6.5vh,38px)}#hand{padding-top:12px}}
-@media(max-width:560px){#table{grid-template-columns:minmax(0,1.15fr) minmax(0,1.7fr) minmax(0,1.15fr)}header h1{display:none}.pbox .meta{display:none}.pbox .av{font-size:16px}.pbox{padding:2px 6px;gap:4px}.pbox .nm{font-size:11px}#status{font-size:12px}}
+@media(max-width:560px){#live .chip small,#live>span:first-child,.tcchip{display:none}#table{grid-template-columns:minmax(0,1.15fr) minmax(0,1.7fr) minmax(0,1.15fr)}header h1{display:none}.pbox .meta{display:none}.pbox .av{font-size:16px}.pbox{padding:2px 6px;gap:4px}.pbox .nm{font-size:11px}#status{font-size:12px}}
 </style>
 </head>
 <body>
@@ -180,7 +180,7 @@ td.pos{color:#7ee2a0}td.neg{color:#ff8a8a}
 <p><b>Puan:</b> herkes aldığı el eksi hedefi kadar yazar. Hedefinden fazla alan artı yazar (5 olması gerekirken 6 aldıysa +1), eksik alan eksi yazar (8 hedefliyken 6 aldıysa −2). Hedefini tam tutturan 0 yazar.</p>
 <p><b>Kart değişimi (bir sonraki elin başında):</b> fazla aldığı el kadar kart değiştirme hakkı doğar. Artı alan oyuncu eksi alana elinden istediği kartı verir; eksi alan, o renkteki en üst kartını geri verir (kupa 2 verildi, eksi alanda kupa As varsa onu verir). Eksi alan, kaç eksiyse o kadar kartı rakiplerine vermiş olur. O renkte kartı yoksa değişim olmaz.</p>
 <h3>Batma ve Çiz (tekli / eşli)</h3>
-<p><b>Batma:</b> eşlide batma <u>takımın toplam sonucuna</u> göre olur: kozcu olmayan (karşı) takım toplam 0 ya da 1 el alırsa batar (toplam 2 ve üzeri batmaz); kozcu takımı sadece ihaleyi alamazsa batar (ihale kadar eksi), tekli'de 0 el alan oyuncu batar; batan <b>ihale kadar eksi</b> yazar (menüden kapatılabilir). <b>Çiz:</b> ihalede 13 diyen "Çiz" demiş olur. 13 elin hepsini alırsa oyun hemen biter ve kazanır; alamazsa karşı taraf oyunu kazanır (tekli'de diğer oyuncuların en yüksek puanlısı).</p>
+<p><b>Batma:</b> eşlide batma <u>takımın toplam sonucuna</u> göre olur: kozcu olmayan (karşı) takım toplam 0 ya da 1 el alırsa batar (toplam 2 ve üzeri batmaz); kozcu takımı sadece ihaleyi alamazsa batar (ihale kadar eksi), tekli'de 0 el alan oyuncu batar; batan <b>ihale kadar eksi</b> yazar. <b>Çiz:</b> ihalede 13 diyen "Çiz" demiş olur. 13 elin hepsini alırsa oyun hemen biter ve kazanır; alamazsa karşı taraf oyunu kazanır (tekli'de diğer oyuncuların en yüksek puanlısı).</p>
 <h3>Kahveci</h3>
 <p>Arada kahveci "Ne içersiniz?" diye sorar; seçtiğin içecek (çay, kivi, nane limon, zahter, portakal, kuşburnu) tulip bardakta, rengine göre gelir. Botlar da içecek alır. Bardaklar her elde biraz azalır; hepsi bitince kahveci 3-4 el bekler, sonra yeniden sorar. Her içecek <b>10 TL</b>'dir; oyun sonunda toplam hesabı en düşük puanlı (kaybeden) öder. Menüden kapatılabilir.</p>
 <h3>Oyun sonu</h3>
@@ -719,6 +719,7 @@ const defaults={mode:'tekli',level:'zor',target:51,trumpMode:'spade',dummy:true,
 let cfg=Object.assign({},defaults);
 try{cfg=Object.assign(cfg,JSON.parse(localStorage.getItem('batakCfg')||'{}'));}catch(e){}
 if(!Array.isArray(cfg.names))cfg.names=['','','',''];
+cfg.bust=true;
 let G=null,pending=null,hintCard=-1;
 const NAMES={4:['Sen','Hüseyin Usta','Selin','Murat'],3:['Sen','Hüseyin Usta','Selin']};
 const AV=['👤','👤','👤','👤'];
@@ -1102,14 +1103,16 @@ function renderSeat(seat){
     const wrap=document.createElement('div');wrap.className='rev '+pos;
     const ls=pending&&pending.type==='move'&&pending.seat===seat?new Set(legalFor(seat)):null;
     const rows={};
-    h.forEach(c=>{
+    const half=Math.ceil(h.length/2);
+    h.forEach((c,i)=>{
       const e=cardEl(c);
       if(ls){if(ls.has(c)){e.classList.add('ok');e.onclick=()=>humanPlayFor(seat,c);}else e.classList.add('dim');}
       if(hintCard===c)e.classList.add('hint');
-      const key=pos==='t'?0:Sx(c);
+      const key=pos==='t'?(i<half?0:1):Sx(c);
       if(!rows[key]){rows[key]=document.createElement('div');rows[key].className='rr';wrap.appendChild(rows[key]);}
       rows[key].appendChild(e);
     });
+    if(pos==='t'){const L=handLayout(),tc=Math.max(30,Math.min(L.cw*0.72,window.innerHeight*0.16/(1.42*(1+VO))));wrap.style.setProperty('--rcw',tc+'px');if(rows[1])rows[1].style.marginTop=(-(tc*1.42*(1-VO))-3)+'px';}
     el.appendChild(wrap);
   }else{
     const st=document.createElement('div');st.className='stk'+(pos==='t'?'':' v');
@@ -1118,23 +1121,38 @@ function renderSeat(seat){
     if(pos==='t'||pos==='l'||pos==='r'){el.appendChild(st);}
   }
 }
+const VO=0.55;
+function handLayout(){
+  const total=G.M.cards,H=window.innerHeight,avail=Math.max(200,$('table').clientWidth-16);
+  const kk=Math.ceil(total/2);
+  const w2=Math.min(avail/(1+(kk-1)*0.5),0.32*H/(1.42*(1+VO)));
+  const w1=Math.min(avail/(1+(total-1)*0.5),0.30*H/1.42);
+  const two=w2>=w1;
+  return {two,cw:Math.max(36,Math.min(two?w2:w1,150)),avail};
+}
 function renderMe(){
   const me=G.human,hand=G.hands[me],box=$('hand');box.replaceChildren();
+  const L=handLayout(),cw=L.cw;
+  box.style.setProperty('--cw',cw+'px');
+  box.style.minHeight=(22+cw*1.42*(L.two?1+VO:1))+'px';
   const ls=pending&&pending.type==='move'&&pending.seat===me?new Set(legalFor(me)):null;
   const gm=pending&&pending.type==='pick';
-  hand.forEach(c=>{
+  const els=hand.map(c=>{
     const e=cardEl(c);
     if(ls){if(ls.has(c)){e.classList.add('ok');e.onclick=()=>humanPlayFor(me,c);}else e.classList.add('dim');}
     if(gm){e.onclick=()=>toggleSel(c);if(pending.sel.has(c))e.classList.add('sel');if(G.newIds.includes(c))e.classList.add('newc');}
     if(hintCard===c)e.classList.add('hint');
-    box.appendChild(e);
+    return e;
   });
-  const kids=box.children;
-  if(kids.length>1){
-    const cw=kids[0].offsetWidth||60,avail=box.clientWidth-16;
-    const step=Math.min(cw*0.5,(avail-cw)/(kids.length-1));
-    for(let i=1;i<kids.length;i++)kids[i].style.marginLeft=(step-cw)+'px';
-  }
+  const half=Math.ceil(els.length/2);
+  const rows=L.two&&els.length>1?[els.slice(0,half),els.slice(half)]:[els];
+  rows.forEach((r,ri)=>{
+    const row=document.createElement('div');row.className='hr';
+    const step=r.length>1?Math.min(cw*0.62,(L.avail-cw)/(r.length-1)):0;
+    r.forEach((e,k)=>{if(k>0)e.style.marginLeft=(step-cw)+'px';row.appendChild(e);});
+    if(ri>0)row.style.marginTop=(-cw*1.42*(1-VO))+'px';
+    box.appendChild(row);
+  });
 }
 function renderLive(){
   const lv=$('live');
@@ -1165,7 +1183,7 @@ function render(disp){
   G.scores.forEach((s,i)=>{const c=document.createElement('span');c.className='chip'+((G.M.team?i===0:i===G.human)?' me':'');c.innerHTML=`${names[i]}: <b>${s}</b>`;sb.appendChild(c);});
   renderLive();
   $('myGlass').innerHTML=glassHTML(G.human,'mg');
-  const tc=document.createElement('span');tc.className='chip';tc.innerHTML=`${G.M.name} · hedef ${G.cfg.target} · ${{kolay:'Kolay',orta:'Orta',zor:'Zor',uzman:'Uzman'}[G.cfg.level]}`;sb.appendChild(tc);
+  const tc=document.createElement('span');tc.className='chip tcchip';tc.innerHTML=`${G.M.name} · hedef ${G.cfg.target} · ${{kolay:'Kolay',orta:'Orta',zor:'Zor',uzman:'Uzman'}[G.cfg.level]}`;sb.appendChild(tc);
   for(let s=1;s<G.n;s++)renderSeat(s);
   if(G.n===3)$('p-t').replaceChildren();
   renderMe();
@@ -1212,7 +1230,6 @@ function openMenu(){
   if(m.mode==='tekli'||m.mode==='esli')h+='<h3>Koz</h3><div class="opts">'+optBtn('trumpMode','spade','Maça sabit')+optBtn('trumpMode','choose','İhaleci seçer')+'</div>';
   if(m.mode==='esli')h+='<h3>Eşli ayarı</h3><div class="opts">'+optBtn('dummy',true,'Açık eş','ihaleden sonra eş eli açar, kartı ihaleci oynar')+optBtn('dummy',false,'Kapalı','klasik, herkes kendi elini oynar')+'</div>';
   if(m.mode==='esli')h+='<h3>Eş yardımı</h3><div class="opts">'+optBtn('help',true,'Açık','ihaleden önce eşinle elin hakkında konuşursun')+optBtn('help',false,'Kapalı')+'</div>';
-  if(m.mode==='tekli'||m.mode==='esli')h+='<h3>Batma kuralı</h3><div class="opts">'+optBtn('bust',true,'Açık',m.mode==='esli'?'karşı takım toplam 0-1 el alırsa batar (2+ batmaz); ihaleci ihaleyi alamazsa ihale kadar eksi':'0 el alan batar, ihale kadar eksi')+optBtn('bust',false,'Kapalı')+'</div>';
   h+='<h3>Kahveci</h3><div class="opts">'+optBtn('cafe',true,'Açık','arada içecek sorar, oyun sonunda kaybeden öder')+optBtn('cafe',false,'Kapalı')+'</div>';
   h+='<h3>Hız</h3><div class="opts">'+optBtn('speed',1.6,'Yavaş')+optBtn('speed',1,'Normal')+optBtn('speed',0.45,'Hızlı')+'</div>';
   h+='<div class="row"><button class="btn" id="mRulesBtn">Kurallar</button><button class="btn gold" id="mStart">▶ Oyunu Başlat</button></div>';
@@ -1220,7 +1237,7 @@ function openMenu(){
   $('mMenu').classList.add('show');
   $('menuBox').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
     let v=b.dataset.v;const g=b.dataset.g;
-    if(g==='target'||g==='speed')v=+v;else if(g==='dummy'||g==='help'||g==='cafe'||g==='bust')v=v==='true';
+    if(g==='target'||g==='speed')v=+v;else if(g==='dummy'||g==='help'||g==='cafe')v=v==='true';
     cfg[g]=v;
     if(g==='mode'){if(v==='s358'&&cfg.target>30)cfg.target=12;if(v!=='s358'&&cfg.target<30)cfg.target=51;}
     openMenu();
@@ -1234,7 +1251,7 @@ function startGame(){
   if(G){G.aborted=true;}
   pending=null;hintCard=-1;hideActions();
   $('mResult').classList.remove('show');
-  const c=Object.assign({},cfg);
+  const c=Object.assign({},cfg);c.bust=true;
   if(c.mode==='gomme'||c.mode==='s358')c.trumpMode='choose';
   c.budget=cfg.level==='uzman'?(cfg.speed<0.6?260:cfg.speed>1.2?650:420):0;
   c.think=600;
